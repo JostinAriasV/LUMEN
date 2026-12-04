@@ -1,0 +1,845 @@
+fileFormatVersion: 2
+guid: a7d2fab025d1bb74fae3f7d8c5e492b1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2206947848457154475
+    second: scrolling infinite 2d sprite (5)_0
+  - first:
+      213: 1710236446199801654
+    second: scrolling infinite 2d sprite (5)_1
+  - first:
+      213: -4428573178647355741
+    second: scrolling infinite 2d sprite (5)_2
+  - first:
+      213: 3358051596302975238
+    second: scrolling infinite 2d sprite (5)_3
+  - first:
+      213: -292212522724241217
+    second: scrolling infinite 2d sprite (5)_4
+  - first:
+      213: 7787100279983692186
+    second: scrolling infinite 2d sprite (5)_5
+  - first:
+      213: -3015938787388866442
+    second: scrolling infinite 2d sprite (5)_6
+  - first:
+      213: 5004369102313935560
+    second: scrolling infinite 2d sprite (5)_7
+  - first:
+      213: -4521710977662033585
+    second: scrolling infinite 2d sprite (5)_8
+  - first:
+      213: -1811544826599883963
+    second: scrolling infinite 2d sprite (5)_9
+  - first:
+      213: -997754695459681892
+    second: scrolling infinite 2d sprite (5)_10
+  - first:
+      213: 7545554799156558701
+    second: scrolling infinite 2d sprite (5)_11
+  - first:
+      213: 4989042952709537764
+    second: scrolling infinite 2d sprite (5)_12
+  - first:
+      213: 9221275076844025064
+    second: scrolling infinite 2d sprite (5)_13
+  - first:
+      213: -4274370960964780752
+    second: scrolling infinite 2d sprite (5)_14
+  - first:
+      213: -503912374445412312
+    second: scrolling infinite 2d sprite (5)_15
+  - first:
+      213: -3917958446721480949
+    second: scrolling infinite 2d sprite (5)_16
+  - first:
+      213: 4231805014391623857
+    second: scrolling infinite 2d sprite (5)_17
+  - first:
+      213: -7190641124695334705
+    second: scrolling infinite 2d sprite (5)_18
+  - first:
+      213: 5603980401052214927
+    second: scrolling infinite 2d sprite (5)_19
+  - first:
+      213: -8204561003517378361
+    second: scrolling infinite 2d sprite (5)_20
+  - first:
+      213: 1154068752588551152
+    second: scrolling infinite 2d sprite (5)_21
+  - first:
+      213: -786513129192116973
+    second: scrolling infinite 2d sprite (5)_22
+  - first:
+      213: -3593667902246699412
+    second: scrolling infinite 2d sprite (5)_23
+  - first:
+      213: 3290999138107755189
+    second: scrolling infinite 2d sprite (5)_24
+  - first:
+      213: 6331438417258615728
+    second: scrolling infinite 2d sprite (5)_25
+  - first:
+      213: -5866715438333919985
+    second: scrolling infinite 2d sprite (5)_26
+  - first:
+      213: 4150894576904205894
+    second: scrolling infinite 2d sprite (5)_27
+  - first:
+      213: -1125674754513098232
+    second: scrolling infinite 2d sprite (5)_28
+  - first:
+      213: -6388453720472800531
+    second: scrolling infinite 2d sprite (5)_29
+  - first:
+      213: -7338507966161010110
+    second: scrolling infinite 2d sprite (5)_30
+  - first:
+      213: -4141256099013607772
+    second: scrolling infinite 2d sprite (5)_31
+  - first:
+      213: 7649766337300846707
+    second: scrolling infinite 2d sprite (5)_32
+  - first:
+      213: 4061086275877571147
+    second: scrolling infinite 2d sprite (5)_33
+  - first:
+      213: -2834923548977224379
+    second: scrolling infinite 2d sprite (5)_34
+  - first:
+      213: -1095844735844102753
+    second: scrolling infinite 2d sprite (5)_35
+  - first:
+      213: 4368429281407927251
+    second: scrolling infinite 2d sprite (5)_36
+  - first:
+      213: -4792303446788109025
+    second: scrolling infinite 2d sprite (5)_37
+  - first:
+      213: -5639608597951795543
+    second: scrolling infinite 2d sprite (5)_38
+  - first:
+      213: -3271512497637808804
+    second: scrolling infinite 2d sprite (5)_39
+  - first:
+      213: -6890781723142903324
+    second: scrolling infinite 2d sprite (5)_40
+  - first:
+      213: -6538737208688735248
+    second: scrolling infinite 2d sprite (5)_41
+  - first:
+      213: 1637263641183639
+    second: scrolling infinite 2d sprite (5)_42
+  - first:
+      213: -8945066831278412979
+    second: scrolling infinite 2d sprite (5)_43
+  - first:
+      213: -8396506763965180156
+    second: scrolling infinite 2d sprite (5)_44
+  - first:
+      213: 1498565060333674781
+    second: scrolling infinite 2d sprite (5)_45
+  - first:
+      213: -6723436079284894155
+    second: scrolling infinite 2d sprite (5)_46
+  - first:
+      213: -842797407423385504
+    second: scrolling infinite 2d sprite (5)_47
+  - first:
+      213: -3248693094007436918
+    second: scrolling infinite 2d sprite (5)_48
+  - first:
+      213: 7494957943995030521
+    second: scrolling infinite 2d sprite (5)_49
+  - first:
+      213: 8589459094971840344
+    second: scrolling infinite 2d sprite (5)_50
+  - first:
+      213: -4027462358589791358
+    second: scrolling infinite 2d sprite (5)_51
+  - first:
+      213: 5017330203510518759
+    second: scrolling infinite 2d sprite (5)_52
+  - first:
+      213: 7568456139508420514
+    second: scrolling infinite 2d sprite (5)_53
+  - first:
+      213: 7731210324183329756
+    second: scrolling infinite 2d sprite (5)_54
+  - first:
+      213: 7816173364999387605
+    second: scrolling infinite 2d sprite (5)_55
+  - first:
+      213: 2956581199216892018
+    second: scrolling infinite 2d sprite (5)_56
+  - first:
+      213: 5735727495370863289
+    second: scrolling infinite 2d sprite (5)_57
+  - first:
+      213: -7028924283282269037
+    second: scrolling infinite 2d sprite (5)_58
+  - first:
+      213: 4840304268539551670
+    second: scrolling infinite 2d sprite (5)_59
+  - first:
+      213: -6991636857725624870
+    second: scrolling infinite 2d sprite (5)_60
+  - first:
+      213: -2414305295768201600
+    second: scrolling infinite 2d sprite (5)_61
+  - first:
+      213: 1120390505209765685
+    second: scrolling infinite 2d sprite (5)_62
+  - first:
+      213: -8475713413485877652
+    second: scrolling infinite 2d sprite (5)_63
+  - first:
+      213: -355411652501757373
+    second: scrolling infinite 2d sprite (5)_64
+  - first:
+      213: -2461760656299969025
+    second: scrolling infinite 2d sprite (5)_65
+  - first:
+      213: 8867304866499371755
+    second: scrolling infinite 2d sprite (5)_66
+  - first:
+      213: 8410427641610205225
+    second: scrolling infinite 2d sprite (5)_67
+  - first:
+      213: 1990738260394523354
+    second: scrolling infinite 2d sprite (5)_68
+  - first:
+      213: -8144955976542135175
+    second: scrolling infinite 2d sprite (5)_69
+  - first:
+      213: 963835478162759758
+    second: scrolling infinite 2d sprite (5)_70
+  - first:
+      213: -2733089665372609912
+    second: scrolling infinite 2d sprite (5)_71
+  - first:
+      213: -4059009063002353876
+    second: scrolling infinite 2d sprite (5)_72
+  - first:
+      213: 8456335086521561250
+    second: scrolling infinite 2d sprite (5)_73
+  - first:
+      213: -3469016103529921816
+    second: scrolling infinite 2d sprite (5)_74
+  - first:
+      213: -88411443912035310
+    second: scrolling infinite 2d sprite (5)_75
+  - first:
+      213: 2459233688586081612
+    second: scrolling infinite 2d sprite (5)_76
+  - first:
+      213: 2085986224299776757
+    second: scrolling infinite 2d sprite (5)_77
+  - first:
+      213: 7240971740061843641
+    second: scrolling infinite 2d sprite (5)_78
+  - first:
+      213: -906856936620409390
+    second: scrolling infinite 2d sprite (5)_79
+  - first:
+      213: -1893265217421677527
+    second: scrolling infinite 2d sprite (5)_80
+  - first:
+      213: 706300688346730818
+    second: scrolling infinite 2d sprite (5)_81
+  - first:
+      213: -7408020532006808830
+    second: scrolling infinite 2d sprite (5)_82
+  - first:
+      213: -4974120084688070200
+    second: scrolling infinite 2d sprite (5)_83
+  - first:
+      213: 3120091251946074043
+    second: scrolling infinite 2d sprite (5)_84
+  - first:
+      213: -2266842656276626105
+    second: scrolling infinite 2d sprite (5)_85
+  - first:
+      213: 7530653362958285422
+    second: scrolling infinite 2d sprite (5)_86
+  - first:
+      213: -2700767589653327428
+    second: scrolling infinite 2d sprite (5)_87
+  - first:
+      213: -7348785471609215891
+    second: scrolling infinite 2d sprite (5)_88
+  - first:
+      213: -9208488356019873862
+    second: scrolling infinite 2d sprite (5)_89
+  - first:
+      213: 8244671028242334377
+    second: scrolling infinite 2d sprite (5)_90
+  - first:
+      213: 8557171478186132431
+    second: scrolling infinite 2d sprite (5)_91
+  - first:
+      213: 6612114580762112911
+    second: scrolling infinite 2d sprite (5)_92
+  - first:
+      213: -9097496193561021964
+    second: scrolling infinite 2d sprite (5)_93
+  - first:
+      213: 3377829226086548017
+    second: scrolling infinite 2d sprite (5)_94
+  - first:
+      213: 8220144130585048115
+    second: scrolling infinite 2d sprite (5)_95
+  - first:
+      213: 2837352059719765968
+    second: scrolling infinite 2d sprite (5)_96
+  - first:
+      213: -6833071263765407796
+    second: scrolling infinite 2d sprite (5)_97
+  - first:
+      213: 2084581186657020052
+    second: scrolling infinite 2d sprite (5)_98
+  - first:
+      213: 4259995933643201692
+    second: scrolling infinite 2d sprite (5)_99
+  - first:
+      213: -8489222526691039174
+    second: scrolling infinite 2d sprite (5)_100
+  - first:
+      213: 9220134725961379626
+    second: scrolling infinite 2d sprite (5)_101
+  - first:
+      213: -4947777250391435906
+    second: scrolling infinite 2d sprite (5)_102
+  - first:
+      213: 3283364549168833095
+    second: scrolling infinite 2d sprite (5)_103
+  - first:
+      213: 3472083107012394054
+    second: scrolling infinite 2d sprite (5)_104
+  - first:
+      213: 5586528367521721942
+    second: scrolling infinite 2d sprite (5)_105
+  - first:
+      213: -5232658546157487562
+    second: scrolling infinite 2d sprite (5)_106
+  - first:
+      213: 8610139729699096287
+    second: scrolling infinite 2d sprite (5)_107
+  - first:
+      213: -6642279518062314576
+    second: scrolling infinite 2d sprite (5)_108
+  - first:
+      213: 2077597671178242800
+    second: scrolling infinite 2d sprite (5)_109
+  - first:
+      213: 3364516269650585424
+    second: scrolling infinite 2d sprite (5)_110
+  - first:
+      213: -7721407685097636355
+    second: scrolling infinite 2d sprite (5)_111
+  - first:
+      213: 2533220923525474965
+    second: scrolling infinite 2d sprite (5)_112
+  - first:
+      213: -4798910056479675897
+    second: scrolling infinite 2d sprite (5)_113
+  - first:
+      213: 8677104939225316600
+    second: scrolling infinite 2d sprite (5)_114
+  - first:
+      213: -4217165778188606582
+    second: scrolling infinite 2d sprite (5)_115
+  - first:
+      213: 6103127876560811297
+    second: scrolling infinite 2d sprite (5)_116
+  - first:
+      213: -2348112394019365221
+    second: scrolling infinite 2d sprite (5)_117
+  - first:
+      213: -3901931205174077773
+    second: scrolling infinite 2d sprite (5)_118
+  - first:
+      213: -5893082086744781662
+    second: scrolling infinite 2d sprite (5)_119
+  - first:
+      213: 4326510340391024678
+    second: scrolling infinite 2d sprite (5)_120
+  - first:
+      213: -5803333090352432966
+    second: scrolling infinite 2d sprite (5)_121
+  - first:
+      213: -4624048935620808234
+    second: scrolling infinite 2d sprite (5)_122
+  - first:
+      213: -3845435255189011144
+    second: scrolling infinite 2d sprite (5)_123
+  - first:
+      213: -6597863784561039789
+    second: scrolling infinite 2d sprite (5)_124
+  - first:
+      213: 4695149942950946976
+    second: scrolling infinite 2d sprite (5)_125
+  - first:
+      213: -3858587695859715692
+    second: scrolling infinite 2d sprite (5)_126
+  - first:
+      213: -2813059297652994384
+    second: scrolling infinite 2d sprite (5)_127
+  - first:
+      213: 8196452970534420381
+    second: scrolling infinite 2d sprite (5)_128
+  - first:
+      213: 8911380829965188608
+    second: scrolling infinite 2d sprite (5)_129
+  - first:
+      213: 7714484125031319969
+    second: scrolling infinite 2d sprite (5)_130
+  - first:
+      213: -3844694850811678948
+    second: scrolling infinite 2d sprite (5)_131
+  - first:
+      213: -659362540590551394
+    second: scrolling infinite 2d sprite (5)_132
+  - first:
+      213: 4938026741060725947
+    second: scrolling infinite 2d sprite (5)_133
+  - first:
+      213: -7768340542141859171
+    second: scrolling infinite 2d sprite (5)_134
+  - first:
+      213: 6605248520224397307
+    second: scrolling infinite 2d sprite (5)_135
+  - first:
+      213: 4042051678439229498
+    second: scrolling infinite 2d sprite (5)_136
+  - first:
+      213: 4514652802366520346
+    second: scrolling infinite 2d sprite (5)_137
+  - first:
+      213: 6077778710052381245
+    second: scrolling infinite 2d sprite (5)_138
+  - first:
+      213: 8904789126860936759
+    second: scrolling infinite 2d sprite (5)_139
+  - first:
+      213: -8376238100750971562
+    second: scrolling infinite 2d sprite (5)_140
+  - first:
+      213: 7017654604086172522
+    second: scrolling infinite 2d sprite (5)_141
+  - first:
+      213: -2408985281455948562
+    second: scrolling infinite 2d sprite (5)_142
+  - first:
+      213: -553694643045505344
+    second: scrolling infinite 2d sprite (5)_143
+  - first:
+      213: -6500264013685131217
+    second: scrolling infinite 2d sprite (5)_144
+  - first:
+      213: 108329396281146128
+    second: scrolling infinite 2d sprite (5)_145
+  - first:
+      213: 8590906423656250411
+    second: scrolling infinite 2d sprite (5)_146
+  - first:
+      213: -5418861809845076870
+    second: scrolling infinite 2d sprite (5)_147
+  - first:
+      213: 7139507995626576114
+    second: scrolling infinite 2d sprite (5)_148
+  - first:
+      213: -4372917216801204312
+    second: scrolling infinite 2d sprite (5)_149
+  - first:
+      213: 1795618965910725746
+    second: scrolling infinite 2d sprite (5)_150
+  - first:
+      213: -3679121218469825943
+    second: scrolling infinite 2d sprite (5)_151
+  - first:
+      213: -1686124095068379296
+    second: scrolling infinite 2d sprite (5)_152
+  - first:
+      213: 4293210911423319592
+    second: scrolling infinite 2d sprite (5)_153
+  - first:
+      213: -6670600960539744869
+    second: scrolling infinite 2d sprite (5)_154
+  - first:
+      213: 8706170265398388791
+    second: scrolling infinite 2d sprite (5)_155
+  - first:
+      213: 3981780181818010259
+    second: scrolling infinite 2d sprite (5)_156
+  - first:
+      213: 2483584836346933639
+    second: scrolling infinite 2d sprite (5)_157
+  - first:
+      213: -1253613446471098382
+    second: scrolling infinite 2d sprite (5)_158
+  - first:
+      213: 313032902433192295
+    second: scrolling infinite 2d sprite (5)_159
+  - first:
+      213: 3740454426209422711
+    second: scrolling infinite 2d sprite (5)_160
+  - first:
+      213: -6134517628558608806
+    second: scrolling infinite 2d sprite (5)_161
+  - first:
+      213: 500747531104984081
+    second: scrolling infinite 2d sprite (5)_162
+  - first:
+      213: -5224215330349260940
+    second: scrolling infinite 2d sprite (5)_163
+  - first:
+      213: -2687188509094931372
+    second: scrolling infinite 2d sprite (5)_164
+  - first:
+      213: -3536841561263336592
+    second: scrolling infinite 2d sprite (5)_165
+  - first:
+      213: -1213021543037174151
+    second: scrolling infinite 2d sprite (5)_166
+  - first:
+      213: 1930409778320609482
+    second: scrolling infinite 2d sprite (5)_167
+  - first:
+      213: 2097878934176999184
+    second: scrolling infinite 2d sprite (5)_168
+  - first:
+      213: 4541149247602656345
+    second: scrolling infinite 2d sprite (5)_169
+  - first:
+      213: 8727193756766446474
+    second: scrolling infinite 2d sprite (5)_170
+  - first:
+      213: -3788986098918581066
+    second: scrolling infinite 2d sprite (5)_171
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: scrolling infinite 2d sprite (5)_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 375
+        height: 500
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bafe9111067a0ae10800000000000000
+      internalID: 2206947848457154475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrolling infinite 2d sprite (5)_1
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 0
+        width: 375
+        height: 500
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6376aa19cfafbb710800000000000000
+      internalID: 1710236446199801654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrolling infinite 2d sprite (5)_2
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 0
+        width: 384
+        height: 500
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 5, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aed6e8582c8a82c0800000000000000
+      internalID: -4428573178647355741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrolling infinite 2d sprite (5)_3
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 0
+        width: 375
+        height: 500
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 11, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 601821792223a9e20800000000000000
+      internalID: 3358051596302975238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrolling infinite 2d sprite (5)_4
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 0
+        width: 375
+        height: 500
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb0d910424ad1fbf0800000000000000
+      internalID: -292212522724241217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrolling infinite 2d sprite (5)_5
+      rect:
+        serializedVersion: 2
+        x: 1875
+        y: 0
+        width: 375
+        height: 500
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a99d5c26276511c60800000000000000
+      internalID: 7787100279983692186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrolling infinite 2d sprite (5)_6
+      rect:
+        serializedVersion: 2
+        x: 2250
+        y: 0
+        width: 375
+        height: 500
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6704d59e6ab3526d0800000000000000
+      internalID: -3015938787388866442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrolling infinite 2d sprite (5)_7
+      rect:
+        serializedVersion: 2
+        x: 2625
+        y: 0
+        width: 375
+        height: 500
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c2dc5c2f27137540800000000000000
+      internalID: 5004369102313935560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4b56881a2542876498e52efadedfe6a3
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":8.0,"y":1.0},"gridSpriteSize":{"x":375.0,"y":500.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      scrolling infinite 2d sprite (5)_0: 2206947848457154475
+      scrolling infinite 2d sprite (5)_1: 1710236446199801654
+      scrolling infinite 2d sprite (5)_2: -4428573178647355741
+      scrolling infinite 2d sprite (5)_3: 3358051596302975238
+      scrolling infinite 2d sprite (5)_4: -292212522724241217
+      scrolling infinite 2d sprite (5)_5: 7787100279983692186
+      scrolling infinite 2d sprite (5)_6: -3015938787388866442
+      scrolling infinite 2d sprite (5)_7: 5004369102313935560
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

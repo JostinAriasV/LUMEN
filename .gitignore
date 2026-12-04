@@ -1,0 +1,34 @@
+# Unity generated files and local settings
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Bb]uild/
+/[Bb]uilds/
+/LumenWeb/
+/[Mm]emory[Cc]aptures/
+/[Rr]ecordings/
+/.utmp/
+/.vs/
+/.idea/
+/.vscode/
+/*.csproj
+/*.sln
+/*.slnx
+/*.user
+/*.unityproj
+/*.pidb
+/*.pdb
+/*.mdb
+/*.zip
+/*.log
+/sysinfo.txt
+/mono_crash.*
+/*_BackUpThisFolder_ButDontShipItWithYourGame/
+/*_BurstDebugInformation_DoNotShip/
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+# Preserve Unity source assets, StreamingAssets and .meta files.

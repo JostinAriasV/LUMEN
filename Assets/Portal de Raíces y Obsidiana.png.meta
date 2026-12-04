@@ -1,0 +1,455 @@
+fileFormatVersion: 2
+guid: c60785a962211254bb2c3ec94f274e41
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 371297629110517978
+    second: "Portal de Ra\xEDces y Obsidiana_0"
+  - first:
+      213: -1131654766238257285
+    second: "Portal de Ra\xEDces y Obsidiana_1"
+  - first:
+      213: 4472729475222723436
+    second: "Portal de Ra\xEDces y Obsidiana_2"
+  - first:
+      213: 6673177322579715699
+    second: "Portal de Ra\xEDces y Obsidiana_3"
+  - first:
+      213: 1975378967825356741
+    second: "Portal de Ra\xEDces y Obsidiana_4"
+  - first:
+      213: -1361560491132291129
+    second: "Portal de Ra\xEDces y Obsidiana_5"
+  - first:
+      213: -6622224024586392694
+    second: "Portal de Ra\xEDces y Obsidiana_6"
+  - first:
+      213: 967176250003220414
+    second: "Portal de Ra\xEDces y Obsidiana_7"
+  - first:
+      213: 7677142802502185478
+    second: "Portal de Ra\xEDces y Obsidiana_8"
+  - first:
+      213: -4931168690223051077
+    second: "Portal de Ra\xEDces y Obsidiana_9"
+  - first:
+      213: -6201081807904097575
+    second: "Portal de Ra\xEDces y Obsidiana_10"
+  - first:
+      213: 7686257902084904167
+    second: "Portal de Ra\xEDces y Obsidiana_11"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Portal de Ra\xEDces y Obsidiana_0"
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 15
+        width: 1207
+        height: 1238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad0c319f93d172500800000000000000
+      internalID: 371297629110517978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Portal de Ra\xEDces y Obsidiana_1"
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 771
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7fadf16cfd8b40f0800000000000000
+      internalID: -1131654766238257285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Portal de Ra\xEDces y Obsidiana_2"
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 319
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6bd11b92c3521e30800000000000000
+      internalID: 4472729475222723436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Portal de Ra\xEDces y Obsidiana_3"
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 319
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3766e8b3b63eb9c50800000000000000
+      internalID: 6673177322579715699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Portal de Ra\xEDces y Obsidiana_4"
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 326
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c7120a84b4f96b10800000000000000
+      internalID: 1975378967825356741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Portal de Ra\xEDces y Obsidiana_5"
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 326
+        width: 26
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c77ad972f3ca1de0800000000000000
+      internalID: -1361560491132291129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Portal de Ra\xEDces y Obsidiana_6"
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 309
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8b687fe5522914a0800000000000000
+      internalID: -6622224024586392694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Portal de Ra\xEDces y Obsidiana_7"
+      rect:
+        serializedVersion: 2
+        x: 1169
+        y: 310
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb7e2a0dca91c6d00800000000000000
+      internalID: 967176250003220414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Portal de Ra\xEDces y Obsidiana_8"
+      rect:
+        serializedVersion: 2
+        x: 1226
+        y: 216
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 602f61124b0ba8a60800000000000000
+      internalID: 7677142802502185478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Portal de Ra\xEDces y Obsidiana_9"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 132
+        width: 10
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbe0ab3e338f09bb0800000000000000
+      internalID: -4931168690223051077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Portal de Ra\xEDces y Obsidiana_10"
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 51
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9da3db053f451f9a0800000000000000
+      internalID: -6201081807904097575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Portal de Ra\xEDces y Obsidiana_11"
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 35
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e45fc1a6d21baa60800000000000000
+      internalID: 7686257902084904167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Portal de Ra\xEDces y Obsidiana_0": 371297629110517978
+      "Portal de Ra\xEDces y Obsidiana_1": -1131654766238257285
+      "Portal de Ra\xEDces y Obsidiana_10": -6201081807904097575
+      "Portal de Ra\xEDces y Obsidiana_11": 7686257902084904167
+      "Portal de Ra\xEDces y Obsidiana_2": 4472729475222723436
+      "Portal de Ra\xEDces y Obsidiana_3": 6673177322579715699
+      "Portal de Ra\xEDces y Obsidiana_4": 1975378967825356741
+      "Portal de Ra\xEDces y Obsidiana_5": -1361560491132291129
+      "Portal de Ra\xEDces y Obsidiana_6": -6622224024586392694
+      "Portal de Ra\xEDces y Obsidiana_7": 967176250003220414
+      "Portal de Ra\xEDces y Obsidiana_8": 7677142802502185478
+      "Portal de Ra\xEDces y Obsidiana_9": -4931168690223051077
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

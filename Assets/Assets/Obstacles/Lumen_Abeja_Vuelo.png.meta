@@ -1,0 +1,286 @@
+fileFormatVersion: 2
+guid: e4a1780d3d2585b45b8ff519f99b5e1d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -298301873079332181
+    second: Lumen_Abeja_Vuelo_0
+  - first:
+      213: 3138552046555771578
+    second: Lumen_Abeja_Vuelo_1
+  - first:
+      213: -5361346411808800077
+    second: Lumen_Abeja_Vuelo_2
+  - first:
+      213: 7634399622151862004
+    second: Lumen_Abeja_Vuelo_3
+  - first:
+      213: 2199249458148007092
+    second: Lumen_Abeja_Vuelo_4
+  - first:
+      213: 3602025794354361978
+    second: Lumen_Abeja_Vuelo_5
+  - first:
+      213: -5562081824680217960
+    second: Lumen_Abeja_Vuelo_6
+  - first:
+      213: -3696183916360903297
+    second: Lumen_Abeja_Vuelo_7
+  - first:
+      213: -4846937843512989730
+    second: Lumen_Abeja_Vuelo_8
+  - first:
+      213: 2858148968398002851
+    second: Lumen_Abeja_Vuelo_9
+  - first:
+      213: -8340330909316752331
+    second: Lumen_Abeja_Vuelo_10
+  - first:
+      213: 2404254503994378598
+    second: Lumen_Abeja_Vuelo_11
+  - first:
+      213: -1297893580142741832
+    second: Lumen_Abeja_Vuelo_12
+  - first:
+      213: -8800795079665541528
+    second: Lumen_Abeja_Vuelo_13
+  - first:
+      213: 6908731052074080465
+    second: Lumen_Abeja_Vuelo_14
+  - first:
+      213: 104876420414075494
+    second: Lumen_Abeja_Vuelo_15
+  - first:
+      213: -1253789646939751210
+    second: Lumen_Abeja_Vuelo_16
+  - first:
+      213: -5820118280144038887
+    second: Lumen_Abeja_Vuelo_17
+  - first:
+      213: -8023444674822814629
+    second: Lumen_Abeja_Vuelo_18
+  - first:
+      213: 7945831699084321296
+    second: Lumen_Abeja_Vuelo_19
+  - first:
+      213: 1309236289469548216
+    second: Lumen_Abeja_Vuelo_20
+  - first:
+      213: -5135906900179359036
+    second: Lumen_Abeja_Vuelo_21
+  - first:
+      213: 9013714590024534711
+    second: Lumen_Abeja_Vuelo_22
+  - first:
+      213: -7546369073474441967
+    second: Lumen_Abeja_Vuelo_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Lumen_Abeja_Vuelo_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 724
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba2d543e6083cdbf0800000000000000
+      internalID: -298301873079332181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lumen_Abeja_Vuelo_1
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 0
+        width: 724
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab2380425706e8b20800000000000000
+      internalID: 3138552046555771578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lumen_Abeja_Vuelo_2
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 0
+        width: 724
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b2425618dba895b0800000000000000
+      internalID: -5361346411808800077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 546a55617caef484d907160ce5782e94
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":3.0,"y":1.0},"gridSpriteSize":{"x":724.0,"y":724.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Lumen_Abeja_Vuelo_0: -298301873079332181
+      Lumen_Abeja_Vuelo_1: 3138552046555771578
+      Lumen_Abeja_Vuelo_2: -5361346411808800077
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1014 @@
+fileFormatVersion: 2
+guid: 388934d583304fc44be7f2d25c1fcac2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6991255460751784628
+    second: Plataformas flotantes del bosque encantado_0
+  - first:
+      213: -8738181235216951042
+    second: Plataformas flotantes del bosque encantado_1
+  - first:
+      213: 1936436949807660977
+    second: Plataformas flotantes del bosque encantado_2
+  - first:
+      213: 6890957644092503581
+    second: Plataformas flotantes del bosque encantado_3
+  - first:
+      213: 3684381447552050800
+    second: Plataformas flotantes del bosque encantado_4
+  - first:
+      213: -1940218318761789143
+    second: Plataformas flotantes del bosque encantado_5
+  - first:
+      213: 8209835287991952356
+    second: Plataformas flotantes del bosque encantado_6
+  - first:
+      213: -9072552263422122329
+    second: Plataformas flotantes del bosque encantado_7
+  - first:
+      213: 1630201427662646103
+    second: Plataformas flotantes del bosque encantado_8
+  - first:
+      213: 7763561678819724704
+    second: Plataformas flotantes del bosque encantado_9
+  - first:
+      213: 8355660013752204127
+    second: Plataformas flotantes del bosque encantado_10
+  - first:
+      213: -3366827493841129789
+    second: Plataformas flotantes del bosque encantado_11
+  - first:
+      213: 7513514071344754244
+    second: Plataformas flotantes del bosque encantado_12
+  - first:
+      213: -3072965975769492806
+    second: Plataformas flotantes del bosque encantado_13
+  - first:
+      213: -4516544581245074716
+    second: Plataformas flotantes del bosque encantado_14
+  - first:
+      213: 6071227805924141312
+    second: Plataformas flotantes del bosque encantado_15
+  - first:
+      213: 1923777278932248612
+    second: Plataformas flotantes del bosque encantado_16
+  - first:
+      213: -1522846052195378826
+    second: Plataformas flotantes del bosque encantado_17
+  - first:
+      213: 4214528700679061986
+    second: Plataformas flotantes del bosque encantado_18
+  - first:
+      213: -638859609573233560
+    second: Plataformas flotantes del bosque encantado_19
+  - first:
+      213: -1716037374665423972
+    second: Plataformas flotantes del bosque encantado_20
+  - first:
+      213: 6710748463500750606
+    second: Plataformas flotantes del bosque encantado_21
+  - first:
+      213: 3926761405477562763
+    second: Plataformas flotantes del bosque encantado_22
+  - first:
+      213: -2096604067699926624
+    second: Plataformas flotantes del bosque encantado_23
+  - first:
+      213: -4344097001993774372
+    second: Plataformas flotantes del bosque encantado_24
+  - first:
+      213: 8775304270218645718
+    second: Plataformas flotantes del bosque encantado_25
+  - first:
+      213: -4719653060773851963
+    second: Plataformas flotantes del bosque encantado_26
+  - first:
+      213: 4587062642728269955
+    second: Plataformas flotantes del bosque encantado_27
+  - first:
+      213: 2760007207986836969
+    second: Plataformas flotantes del bosque encantado_28
+  - first:
+      213: -2162309782081078042
+    second: Plataformas flotantes del bosque encantado_29
+  - first:
+      213: 1176514271725648415
+    second: Plataformas flotantes del bosque encantado_30
+  - first:
+      213: -3668309815290629453
+    second: Plataformas flotantes del bosque encantado_31
+  - first:
+      213: 6254047461685967855
+    second: Plataformas flotantes del bosque encantado_32
+  - first:
+      213: 109935752872043635
+    second: Plataformas flotantes del bosque encantado_33
+  - first:
+      213: 7045269694666026440
+    second: Plataformas flotantes del bosque encantado_34
+  - first:
+      213: 6429181789065159651
+    second: Plataformas flotantes del bosque encantado_35
+  - first:
+      213: 5361926210253750980
+    second: Plataformas flotantes del bosque encantado_36
+  - first:
+      213: 2734294584154834450
+    second: Plataformas flotantes del bosque encantado_37
+  - first:
+      213: 1710448700044752505
+    second: Plataformas flotantes del bosque encantado_38
+  - first:
+      213: -5471279645864976091
+    second: Plataformas flotantes del bosque encantado_39
+  - first:
+      213: 7428181582760888174
+    second: Plataformas flotantes del bosque encantado_40
+  - first:
+      213: -4534942630949138755
+    second: Plataformas flotantes del bosque encantado_41
+  - first:
+      213: 2786361834545712734
+    second: Plataformas flotantes del bosque encantado_42
+  - first:
+      213: -219754102298575918
+    second: Plataformas flotantes del bosque encantado_43
+  - first:
+      213: -2957719645241100071
+    second: Plataformas flotantes del bosque encantado_44
+  - first:
+      213: -6858494308833082666
+    second: Plataformas flotantes del bosque encantado_45
+  - first:
+      213: -1558025927032356438
+    second: Plataformas flotantes del bosque encantado_46
+  - first:
+      213: 3187391962021247687
+    second: Plataformas flotantes del bosque encantado_47
+  - first:
+      213: 3681814242298334032
+    second: Plataformas flotantes del bosque encantado_48
+  - first:
+      213: 1840444954628857795
+    second: Plataformas flotantes del bosque encantado_49
+  - first:
+      213: 3459805277526699402
+    second: Plataformas flotantes del bosque encantado_50
+  - first:
+      213: 7003860220463568470
+    second: Plataformas flotantes del bosque encantado_51
+  - first:
+      213: 7764108599866126596
+    second: Plataformas flotantes del bosque encantado_52
+  - first:
+      213: 6750773929647535086
+    second: Plataformas flotantes del bosque encantado_53
+  - first:
+      213: 5548495137212589114
+    second: Plataformas flotantes del bosque encantado_54
+  - first:
+      213: -4529062100131390066
+    second: Plataformas flotantes del bosque encantado_55
+  - first:
+      213: 3825808320270133433
+    second: Plataformas flotantes del bosque encantado_56
+  - first:
+      213: -5034318488028878719
+    second: Plataformas flotantes del bosque encantado_57
+  - first:
+      213: 9037646167108896546
+    second: Plataformas flotantes del bosque encantado_58
+  - first:
+      213: 8477359511190873925
+    second: Plataformas flotantes del bosque encantado_59
+  - first:
+      213: -3324589771125328830
+    second: Plataformas flotantes del bosque encantado_60
+  - first:
+      213: 6957185529346966908
+    second: Plataformas flotantes del bosque encantado_61
+  - first:
+      213: 3496828948507123066
+    second: Plataformas flotantes del bosque encantado_62
+  - first:
+      213: 5248519169115337116
+    second: Plataformas flotantes del bosque encantado_63
+  - first:
+      213: 7819777619105890243
+    second: Plataformas flotantes del bosque encantado_64
+  - first:
+      213: -8611751106109542918
+    second: Plataformas flotantes del bosque encantado_65
+  - first:
+      213: -744244260203823930
+    second: Plataformas flotantes del bosque encantado_66
+  - first:
+      213: 22626156636664658
+    second: Plataformas flotantes del bosque encantado_67
+  - first:
+      213: 4021900542979394688
+    second: Plataformas flotantes del bosque encantado_68
+  - first:
+      213: -8716183828986577498
+    second: Plataformas flotantes del bosque encantado_69
+  - first:
+      213: 8469885177509715470
+    second: Plataformas flotantes del bosque encantado_70
+  - first:
+      213: -5643733147730435231
+    second: Plataformas flotantes del bosque encantado_71
+  - first:
+      213: -2594350413050078969
+    second: Plataformas flotantes del bosque encantado_72
+  - first:
+      213: -9073131812873153797
+    second: Plataformas flotantes del bosque encantado_73
+  - first:
+      213: -3583249069354290510
+    second: Plataformas flotantes del bosque encantado_74
+  - first:
+      213: -2127096807000382228
+    second: Plataformas flotantes del bosque encantado_75
+  - first:
+      213: 3885566583783942352
+    second: Plataformas flotantes del bosque encantado_76
+  - first:
+      213: -6227028830304879395
+    second: Plataformas flotantes del bosque encantado_77
+  - first:
+      213: -1602783808969379236
+    second: Plataformas flotantes del bosque encantado_78
+  - first:
+      213: 423880913139222051
+    second: Plataformas flotantes del bosque encantado_79
+  - first:
+      213: 1717864557470630719
+    second: Plataformas flotantes del bosque encantado_80
+  - first:
+      213: -1146488338133321018
+    second: Plataformas flotantes del bosque encantado_81
+  - first:
+      213: -5311937170139835422
+    second: Plataformas flotantes del bosque encantado_82
+  - first:
+      213: 4367916439997120713
+    second: Plataformas flotantes del bosque encantado_83
+  - first:
+      213: -8632268931943064713
+    second: Plataformas flotantes del bosque encantado_84
+  - first:
+      213: 2861252094917237898
+    second: Plataformas flotantes del bosque encantado_85
+  - first:
+      213: 4107442100684868225
+    second: Plataformas flotantes del bosque encantado_86
+  - first:
+      213: -1371484474463890270
+    second: Plataformas flotantes del bosque encantado_87
+  - first:
+      213: -1561886668678607168
+    second: Plataformas flotantes del bosque encantado_88
+  - first:
+      213: 9150914428972042103
+    second: Plataformas flotantes del bosque encantado_89
+  - first:
+      213: 1324112661797409246
+    second: Plataformas flotantes del bosque encantado_90
+  - first:
+      213: 6973702770138778769
+    second: Plataformas flotantes del bosque encantado_91
+  - first:
+      213: 2984593222226228600
+    second: Plataformas flotantes del bosque encantado_92
+  - first:
+      213: 5730773773710461187
+    second: Plataformas flotantes del bosque encantado_93
+  - first:
+      213: -1850594582781279378
+    second: Plataformas flotantes del bosque encantado_94
+  - first:
+      213: 8689414539186506850
+    second: Plataformas flotantes del bosque encantado_95
+  - first:
+      213: 2954035685554724335
+    second: Plataformas flotantes del bosque encantado_96
+  - first:
+      213: 5701052434369710108
+    second: Plataformas flotantes del bosque encantado_97
+  - first:
+      213: 8118397559313485683
+    second: Plataformas flotantes del bosque encantado_98
+  - first:
+      213: 7035575314638745571
+    second: Plataformas flotantes del bosque encantado_99
+  - first:
+      213: 5802789613189647209
+    second: Plataformas flotantes del bosque encantado_100
+  - first:
+      213: -7124188153981383638
+    second: Plataformas flotantes del bosque encantado_101
+  - first:
+      213: 5397383471661844623
+    second: Plataformas flotantes del bosque encantado_102
+  - first:
+      213: 5996102467651431957
+    second: Plataformas flotantes del bosque encantado_103
+  - first:
+      213: 5835536830107128071
+    second: Plataformas flotantes del bosque encantado_104
+  - first:
+      213: -1980203688881362285
+    second: Plataformas flotantes del bosque encantado_105
+  - first:
+      213: -3968754370338244335
+    second: Plataformas flotantes del bosque encantado_106
+  - first:
+      213: 6390726143319654129
+    second: Plataformas flotantes del bosque encantado_107
+  - first:
+      213: -5522132792498589158
+    second: Plataformas flotantes del bosque encantado_108
+  - first:
+      213: -8168155767221777699
+    second: Plataformas flotantes del bosque encantado_109
+  - first:
+      213: 8960354966138160789
+    second: Plataformas flotantes del bosque encantado_110
+  - first:
+      213: 7270078753510874612
+    second: Plataformas flotantes del bosque encantado_111
+  - first:
+      213: -2084792397563068909
+    second: Plataformas flotantes del bosque encantado_112
+  - first:
+      213: 2980216927815969281
+    second: Plataformas flotantes del bosque encantado_113
+  - first:
+      213: -9064046674060618980
+    second: Plataformas flotantes del bosque encantado_114
+  - first:
+      213: -3908996073393504605
+    second: Plataformas flotantes del bosque encantado_115
+  - first:
+      213: -7167649655120005784
+    second: Plataformas flotantes del bosque encantado_116
+  - first:
+      213: 4494058043747072432
+    second: Plataformas flotantes del bosque encantado_117
+  - first:
+      213: 504636664185266596
+    second: Plataformas flotantes del bosque encantado_118
+  - first:
+      213: -5689889280459264510
+    second: Plataformas flotantes del bosque encantado_119
+  - first:
+      213: 8489731739374763168
+    second: Plataformas flotantes del bosque encantado_120
+  - first:
+      213: 2285699521952010298
+    second: Plataformas flotantes del bosque encantado_121
+  - first:
+      213: 4794371119510941678
+    second: Plataformas flotantes del bosque encantado_122
+  - first:
+      213: 5580198436485741629
+    second: Plataformas flotantes del bosque encantado_123
+  - first:
+      213: 6260030114535317477
+    second: Plataformas flotantes del bosque encantado_124
+  - first:
+      213: -3789274744867613501
+    second: Plataformas flotantes del bosque encantado_125
+  - first:
+      213: -4091863751172835003
+    second: Plataformas flotantes del bosque encantado_126
+  - first:
+      213: 8190819925827807688
+    second: Plataformas flotantes del bosque encantado_127
+  - first:
+      213: -6938431919168969554
+    second: Plataformas flotantes del bosque encantado_128
+  - first:
+      213: 8921060216742744370
+    second: Plataformas flotantes del bosque encantado_129
+  - first:
+      213: 845888165580658822
+    second: Plataformas flotantes del bosque encantado_130
+  - first:
+      213: -415639568922095062
+    second: Plataformas flotantes del bosque encantado_131
+  - first:
+      213: 5518296130388114340
+    second: Plataformas flotantes del bosque encantado_132
+  - first:
+      213: -1987539249775036867
+    second: Plataformas flotantes del bosque encantado_133
+  - first:
+      213: 8588702864783877086
+    second: Plataformas flotantes del bosque encantado_134
+  - first:
+      213: 1955202154627491697
+    second: Plataformas flotantes del bosque encantado_135
+  - first:
+      213: 6605745320227713431
+    second: Plataformas flotantes del bosque encantado_136
+  - first:
+      213: 6993698586586069071
+    second: Plataformas flotantes del bosque encantado_137
+  - first:
+      213: 5419921223099286060
+    second: Plataformas flotantes del bosque encantado_138
+  - first:
+      213: 9050085725008032030
+    second: Plataformas flotantes del bosque encantado_139
+  - first:
+      213: -232738128334055483
+    second: Plataformas flotantes del bosque encantado_140
+  - first:
+      213: 1124571388369382911
+    second: Plataformas flotantes del bosque encantado_141
+  - first:
+      213: 1741288242843254713
+    second: Plataformas flotantes del bosque encantado_142
+  - first:
+      213: -1863528970028433879
+    second: Plataformas flotantes del bosque encantado_143
+  - first:
+      213: 7794162247484605780
+    second: Plataformas flotantes del bosque encantado_144
+  - first:
+      213: -1927904394867607977
+    second: Plataformas flotantes del bosque encantado_145
+  - first:
+      213: 7305022276163207230
+    second: Plataformas flotantes del bosque encantado_146
+  - first:
+      213: -4910136051767443023
+    second: Plataformas flotantes del bosque encantado_147
+  - first:
+      213: 6229692882832762367
+    second: Plataformas flotantes del bosque encantado_148
+  - first:
+      213: -4424187026558970137
+    second: Plataformas flotantes del bosque encantado_149
+  - first:
+      213: 8237769493858024220
+    second: Plataformas flotantes del bosque encantado_150
+  - first:
+      213: 6937110125894255078
+    second: Plataformas flotantes del bosque encantado_151
+  - first:
+      213: 663274411640423631
+    second: Plataformas flotantes del bosque encantado_152
+  - first:
+      213: 8038385629952868349
+    second: Plataformas flotantes del bosque encantado_153
+  - first:
+      213: -8818254030791399364
+    second: Plataformas flotantes del bosque encantado_154
+  - first:
+      213: 2304933665958146257
+    second: Plataformas flotantes del bosque encantado_155
+  - first:
+      213: 6916212261577300142
+    second: Plataformas flotantes del bosque encantado_156
+  - first:
+      213: -8198354540866941867
+    second: Plataformas flotantes del bosque encantado_157
+  - first:
+      213: -1549189955039116543
+    second: Plataformas flotantes del bosque encantado_158
+  - first:
+      213: -4755879214455596484
+    second: Plataformas flotantes del bosque encantado_159
+  - first:
+      213: -4701406504597159533
+    second: Plataformas flotantes del bosque encantado_160
+  - first:
+      213: -815164158885582325
+    second: Plataformas flotantes del bosque encantado_161
+  - first:
+      213: 4840170526780010353
+    second: Plataformas flotantes del bosque encantado_162
+  - first:
+      213: -8120913091921297857
+    second: Plataformas flotantes del bosque encantado_163
+  - first:
+      213: -2961614076102299858
+    second: Plataformas flotantes del bosque encantado_164
+  - first:
+      213: -5374192906215855225
+    second: Plataformas flotantes del bosque encantado_165
+  - first:
+      213: 5263373597635625342
+    second: Plataformas flotantes del bosque encantado_166
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Plataformas flotantes del bosque encantado_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 941
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4babe10eccde50160800000000000000
+      internalID: 6991255460751784628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataformas flotantes del bosque encantado_1
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 941
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef8d8e3a67ebbb680800000000000000
+      internalID: -8738181235216951042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataformas flotantes del bosque encantado_2
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 941
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bff93b652b9fda10800000000000000
+      internalID: 1936436949807660977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataformas flotantes del bosque encantado_3
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 941
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d16756aa77991af50800000000000000
+      internalID: 6890957644092503581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataformas flotantes del bosque encantado_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 628
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0762166e76d812330800000000000000
+      internalID: 3684381447552050800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataformas flotantes del bosque encantado_5
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 628
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9297f7308b5f215e0800000000000000
+      internalID: -1940218318761789143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataformas flotantes del bosque encantado_6
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 628
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e32a3562b13fe170800000000000000
+      internalID: 8209835287991952356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataformas flotantes del bosque encantado_7
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 628
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a6ee8ce8c1d71280800000000000000
+      internalID: -9072552263422122329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataformas flotantes del bosque encantado_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 315
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75baa20bf83af9610800000000000000
+      internalID: 1630201427662646103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataformas flotantes del bosque encantado_9
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 315
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ad82e9b636bdbb60800000000000000
+      internalID: 7763561678819724704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataformas flotantes del bosque encantado_10
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 315
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5bb2a7238445f370800000000000000
+      internalID: 8355660013752204127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataformas flotantes del bosque encantado_11
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 315
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cea4998b30a641d0800000000000000
+      internalID: -3366827493841129789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataformas flotantes del bosque encantado_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44e27655d3d554860800000000000000
+      internalID: 7513514071344754244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataformas flotantes del bosque encantado_13
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 2
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab2d56fe9b1aa55d0800000000000000
+      internalID: -3072965975769492806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataformas flotantes del bosque encantado_14
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 2
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e20cae02a20251c0800000000000000
+      internalID: -4516544581245074716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataformas flotantes del bosque encantado_15
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 2
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0092592d585514450800000000000000
+      internalID: 6071227805924141312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 8ac478424c542d24fb42a58b06662d3a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":4.0},"gridSpriteSize":{"x":313.0,"y":313.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Plataformas flotantes del bosque encantado_0: 6991255460751784628
+      Plataformas flotantes del bosque encantado_1: -8738181235216951042
+      Plataformas flotantes del bosque encantado_10: 8355660013752204127
+      Plataformas flotantes del bosque encantado_11: -3366827493841129789
+      Plataformas flotantes del bosque encantado_12: 7513514071344754244
+      Plataformas flotantes del bosque encantado_13: -3072965975769492806
+      Plataformas flotantes del bosque encantado_14: -4516544581245074716
+      Plataformas flotantes del bosque encantado_15: 6071227805924141312
+      Plataformas flotantes del bosque encantado_2: 1936436949807660977
+      Plataformas flotantes del bosque encantado_3: 6890957644092503581
+      Plataformas flotantes del bosque encantado_4: 3684381447552050800
+      Plataformas flotantes del bosque encantado_5: -1940218318761789143
+      Plataformas flotantes del bosque encantado_6: 8209835287991952356
+      Plataformas flotantes del bosque encantado_7: -9072552263422122329
+      Plataformas flotantes del bosque encantado_8: 1630201427662646103
+      Plataformas flotantes del bosque encantado_9: 7763561678819724704
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

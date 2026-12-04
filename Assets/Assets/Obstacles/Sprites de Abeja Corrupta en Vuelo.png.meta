@@ -1,0 +1,767 @@
+fileFormatVersion: 2
+guid: c08fcf3b7956a984f92ee6dffa0c1adc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9156615305910847824
+    second: Sprites de Abeja Corrupta en Vuelo_0
+  - first:
+      213: -1710299283652013593
+    second: Sprites de Abeja Corrupta en Vuelo_1
+  - first:
+      213: -350638560350757578
+    second: Sprites de Abeja Corrupta en Vuelo_2
+  - first:
+      213: 5411672453157229264
+    second: Sprites de Abeja Corrupta en Vuelo_3
+  - first:
+      213: -7824730658472530199
+    second: Sprites de Abeja Corrupta en Vuelo_4
+  - first:
+      213: 2965164043032419993
+    second: Sprites de Abeja Corrupta en Vuelo_5
+  - first:
+      213: 2523835040068908833
+    second: Sprites de Abeja Corrupta en Vuelo_6
+  - first:
+      213: 4730257777502573683
+    second: Sprites de Abeja Corrupta en Vuelo_7
+  - first:
+      213: -3707887447788944133
+    second: Sprites de Abeja Corrupta en Vuelo_8
+  - first:
+      213: 2483292593373071137
+    second: Sprites de Abeja Corrupta en Vuelo_9
+  - first:
+      213: -5861332133425268767
+    second: Sprites de Abeja Corrupta en Vuelo_10
+  - first:
+      213: -849203186496267559
+    second: Sprites de Abeja Corrupta en Vuelo_11
+  - first:
+      213: -6627196745025164988
+    second: Sprites de Abeja Corrupta en Vuelo_12
+  - first:
+      213: 3486274692439413373
+    second: Sprites de Abeja Corrupta en Vuelo_13
+  - first:
+      213: 2073416099151484924
+    second: Sprites de Abeja Corrupta en Vuelo_14
+  - first:
+      213: 4461002607150083570
+    second: Sprites de Abeja Corrupta en Vuelo_15
+  - first:
+      213: -1039644792648251034
+    second: Sprites de Abeja Corrupta en Vuelo_16
+  - first:
+      213: -3548232745045914872
+    second: Sprites de Abeja Corrupta en Vuelo_17
+  - first:
+      213: 3190511996840272759
+    second: Sprites de Abeja Corrupta en Vuelo_18
+  - first:
+      213: 3379250388857331329
+    second: Sprites de Abeja Corrupta en Vuelo_19
+  - first:
+      213: -5324693566356991389
+    second: Sprites de Abeja Corrupta en Vuelo_20
+  - first:
+      213: 7196371575536183594
+    second: Sprites de Abeja Corrupta en Vuelo_21
+  - first:
+      213: 755496582669160356
+    second: Sprites de Abeja Corrupta en Vuelo_22
+  - first:
+      213: -2218941046488409925
+    second: Sprites de Abeja Corrupta en Vuelo_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Sprites de Abeja Corrupta en Vuelo_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 17
+        width: 763
+        height: 676
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b67742a4ea2de080800000000000000
+      internalID: -9156615305910847824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites de Abeja Corrupta en Vuelo_1
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 572
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e11152fcdbc348e0800000000000000
+      internalID: -1710299283652013593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites de Abeja Corrupta en Vuelo_2
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 578
+        width: 51
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63d1dbd4618422bf0800000000000000
+      internalID: -350638560350757578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites de Abeja Corrupta en Vuelo_3
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 556
+        width: 259
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d214338c6f1a1b40800000000000000
+      internalID: 5411672453157229264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites de Abeja Corrupta en Vuelo_4
+      rect:
+        serializedVersion: 2
+        x: 1213
+        y: 626
+        width: 63
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eee2ae5ce8f86390800000000000000
+      internalID: -7824730658472530199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites de Abeja Corrupta en Vuelo_5
+      rect:
+        serializedVersion: 2
+        x: 1548
+        y: 0
+        width: 601
+        height: 573
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99e55bdacf0662920800000000000000
+      internalID: 2965164043032419993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites de Abeja Corrupta en Vuelo_6
+      rect:
+        serializedVersion: 2
+        x: 1770
+        y: 604
+        width: 113
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 127bdfad896760320800000000000000
+      internalID: 2523835040068908833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites de Abeja Corrupta en Vuelo_7
+      rect:
+        serializedVersion: 2
+        x: 1880
+        y: 644
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 374d11cf26045a140800000000000000
+      internalID: 4730257777502573683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites de Abeja Corrupta en Vuelo_8
+      rect:
+        serializedVersion: 2
+        x: 1904
+        y: 570
+        width: 213
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf4096fe200fa8cc0800000000000000
+      internalID: -3707887447788944133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites de Abeja Corrupta en Vuelo_9
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 31
+        width: 584
+        height: 526
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1274c55e47d667220800000000000000
+      internalID: 2483292593373071137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites de Abeja Corrupta en Vuelo_10
+      rect:
+        serializedVersion: 2
+        x: 1357
+        y: 439
+        width: 102
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e7ba94ba7d58aea0800000000000000
+      internalID: -5861332133425268767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites de Abeja Corrupta en Vuelo_11
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 343
+        width: 111
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9da92ce73360734f0800000000000000
+      internalID: -849203186496267559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites de Abeja Corrupta en Vuelo_12
+      rect:
+        serializedVersion: 2
+        x: 1426
+        y: 280
+        width: 25
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 449662c3ca77704a0800000000000000
+      internalID: -6627196745025164988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites de Abeja Corrupta en Vuelo_13
+      rect:
+        serializedVersion: 2
+        x: 1365
+        y: 184
+        width: 48
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7219489c5cb16030800000000000000
+      internalID: 3486274692439413373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites de Abeja Corrupta en Vuelo_14
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 164
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf7108de4f046cc10800000000000000
+      internalID: 2073416099151484924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites de Abeja Corrupta en Vuelo_15
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 161
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fda54d5c3aa8ed30800000000000000
+      internalID: 4461002607150083570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites de Abeja Corrupta en Vuelo_16
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 156
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 669cd91c1907291f0800000000000000
+      internalID: -1039644792648251034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites de Abeja Corrupta en Vuelo_17
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 47
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80b01232e1522cec0800000000000000
+      internalID: -3548232745045914872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites de Abeja Corrupta en Vuelo_18
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 34
+        width: 26
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 773694fc1c9f64c20800000000000000
+      internalID: 3190511996840272759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites de Abeja Corrupta en Vuelo_19
+      rect:
+        serializedVersion: 2
+        x: 1977
+        y: 61
+        width: 9
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18e11fa135285ee20800000000000000
+      internalID: 3379250388857331329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites de Abeja Corrupta en Vuelo_20
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 47
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 362db7fa963ea16b0800000000000000
+      internalID: -5324693566356991389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites de Abeja Corrupta en Vuelo_21
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 31
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a296d87e1d5aed360800000000000000
+      internalID: 7196371575536183594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites de Abeja Corrupta en Vuelo_22
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 33
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4af440f93201c7a00800000000000000
+      internalID: 755496582669160356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites de Abeja Corrupta en Vuelo_23
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 33
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb8568aefdcb431e0800000000000000
+      internalID: -2218941046488409925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Sprites de Abeja Corrupta en Vuelo_0: -9156615305910847824
+      Sprites de Abeja Corrupta en Vuelo_1: -1710299283652013593
+      Sprites de Abeja Corrupta en Vuelo_10: -5861332133425268767
+      Sprites de Abeja Corrupta en Vuelo_11: -849203186496267559
+      Sprites de Abeja Corrupta en Vuelo_12: -6627196745025164988
+      Sprites de Abeja Corrupta en Vuelo_13: 3486274692439413373
+      Sprites de Abeja Corrupta en Vuelo_14: 2073416099151484924
+      Sprites de Abeja Corrupta en Vuelo_15: 4461002607150083570
+      Sprites de Abeja Corrupta en Vuelo_16: -1039644792648251034
+      Sprites de Abeja Corrupta en Vuelo_17: -3548232745045914872
+      Sprites de Abeja Corrupta en Vuelo_18: 3190511996840272759
+      Sprites de Abeja Corrupta en Vuelo_19: 3379250388857331329
+      Sprites de Abeja Corrupta en Vuelo_2: -350638560350757578
+      Sprites de Abeja Corrupta en Vuelo_20: -5324693566356991389
+      Sprites de Abeja Corrupta en Vuelo_21: 7196371575536183594
+      Sprites de Abeja Corrupta en Vuelo_22: 755496582669160356
+      Sprites de Abeja Corrupta en Vuelo_23: -2218941046488409925
+      Sprites de Abeja Corrupta en Vuelo_3: 5411672453157229264
+      Sprites de Abeja Corrupta en Vuelo_4: -7824730658472530199
+      Sprites de Abeja Corrupta en Vuelo_5: 2965164043032419993
+      Sprites de Abeja Corrupta en Vuelo_6: 2523835040068908833
+      Sprites de Abeja Corrupta en Vuelo_7: 4730257777502573683
+      Sprites de Abeja Corrupta en Vuelo_8: -3707887447788944133
+      Sprites de Abeja Corrupta en Vuelo_9: 2483292593373071137
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

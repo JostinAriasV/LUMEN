@@ -1,0 +1,462 @@
+fileFormatVersion: 2
+guid: 0ef64539eea66bc42bd2d1ed477b0aeb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3574571820536767229
+    second: Hoja de peligros cristalinos luminosos_0
+  - first:
+      213: 2256594232580945869
+    second: Hoja de peligros cristalinos luminosos_1
+  - first:
+      213: -8296428064274205158
+    second: Hoja de peligros cristalinos luminosos_2
+  - first:
+      213: 9059970860125444180
+    second: Hoja de peligros cristalinos luminosos_3
+  - first:
+      213: 8637656541112665600
+    second: Hoja de peligros cristalinos luminosos_4
+  - first:
+      213: -1727172368726442243
+    second: Hoja de peligros cristalinos luminosos_5
+  - first:
+      213: -3453795911363305577
+    second: Hoja de peligros cristalinos luminosos_6
+  - first:
+      213: -4598181626278248816
+    second: Hoja de peligros cristalinos luminosos_7
+  - first:
+      213: 3313438882791978191
+    second: Hoja de peligros cristalinos luminosos_8
+  - first:
+      213: -4866552228327299498
+    second: Hoja de peligros cristalinos luminosos_9
+  - first:
+      213: 5125574515135023188
+    second: Hoja de peligros cristalinos luminosos_10
+  - first:
+      213: -8245328844030161438
+    second: Hoja de peligros cristalinos luminosos_11
+  - first:
+      213: 9194012246355571058
+    second: Hoja de peligros cristalinos luminosos_12
+  - first:
+      213: 3648818175041764217
+    second: Hoja de peligros cristalinos luminosos_13
+  - first:
+      213: 5183263495179360301
+    second: Hoja de peligros cristalinos luminosos_14
+  - first:
+      213: 8307170583357360574
+    second: Hoja de peligros cristalinos luminosos_15
+  - first:
+      213: -5164863827816475406
+    second: Hoja de peligros cristalinos luminosos_16
+  - first:
+      213: -5786422903503802278
+    second: Hoja de peligros cristalinos luminosos_17
+  - first:
+      213: 6357005749914037183
+    second: Hoja de peligros cristalinos luminosos_18
+  - first:
+      213: -3272472135516082645
+    second: Hoja de peligros cristalinos luminosos_19
+  - first:
+      213: -1032080874952869135
+    second: Hoja de peligros cristalinos luminosos_20
+  - first:
+      213: -7307608236785846831
+    second: Hoja de peligros cristalinos luminosos_21
+  - first:
+      213: 5685062790710817173
+    second: Hoja de peligros cristalinos luminosos_22
+  - first:
+      213: 5202009372878150242
+    second: Hoja de peligros cristalinos luminosos_23
+  - first:
+      213: -5927322602260037795
+    second: Hoja de peligros cristalinos luminosos_24
+  - first:
+      213: 2197971122144145327
+    second: Hoja de peligros cristalinos luminosos_25
+  - first:
+      213: 8918227158210393007
+    second: Hoja de peligros cristalinos luminosos_26
+  - first:
+      213: -5629932082711751050
+    second: Hoja de peligros cristalinos luminosos_27
+  - first:
+      213: 7185780672999334931
+    second: Hoja de peligros cristalinos luminosos_28
+  - first:
+      213: 6108750388844499592
+    second: Hoja de peligros cristalinos luminosos_29
+  - first:
+      213: -612710228930126492
+    second: Hoja de peligros cristalinos luminosos_30
+  - first:
+      213: 6996596409148950599
+    second: Hoja de peligros cristalinos luminosos_31
+  - first:
+      213: 2527811238225555144
+    second: Hoja de peligros cristalinos luminosos_32
+  - first:
+      213: 2843736556986189331
+    second: Hoja de peligros cristalinos luminosos_33
+  - first:
+      213: 6770427243193491086
+    second: Hoja de peligros cristalinos luminosos_34
+  - first:
+      213: -8424477467598085082
+    second: Hoja de peligros cristalinos luminosos_35
+  - first:
+      213: -178946995210735096
+    second: Hoja de peligros cristalinos luminosos_36
+  - first:
+      213: -8648520038379475399
+    second: Hoja de peligros cristalinos luminosos_37
+  - first:
+      213: -1376528103528337670
+    second: Hoja de peligros cristalinos luminosos_38
+  - first:
+      213: -4445062653104988150
+    second: Hoja de peligros cristalinos luminosos_39
+  - first:
+      213: -727035365446149844
+    second: Hoja de peligros cristalinos luminosos_40
+  - first:
+      213: -7652724767317311061
+    second: Hoja de peligros cristalinos luminosos_41
+  - first:
+      213: 7784457620834923468
+    second: Hoja de peligros cristalinos luminosos_42
+  - first:
+      213: -2718257830384830894
+    second: Hoja de peligros cristalinos luminosos_43
+  - first:
+      213: -6727053236119770840
+    second: Hoja de peligros cristalinos luminosos_44
+  - first:
+      213: 1001345607974639612
+    second: Hoja de peligros cristalinos luminosos_45
+  - first:
+      213: -3153843211290243227
+    second: Hoja de peligros cristalinos luminosos_46
+  - first:
+      213: -8081878094262548866
+    second: Hoja de peligros cristalinos luminosos_47
+  - first:
+      213: -6190162781777002755
+    second: Hoja de peligros cristalinos luminosos_48
+  - first:
+      213: 6592504820569693356
+    second: Hoja de peligros cristalinos luminosos_49
+  - first:
+      213: -8122387866387370914
+    second: Hoja de peligros cristalinos luminosos_50
+  - first:
+      213: -695350031725726426
+    second: Hoja de peligros cristalinos luminosos_51
+  - first:
+      213: 2390055954532603422
+    second: Hoja de peligros cristalinos luminosos_52
+  - first:
+      213: -8175309026619101897
+    second: Hoja de peligros cristalinos luminosos_53
+  - first:
+      213: -1774654634105354500
+    second: Hoja de peligros cristalinos luminosos_54
+  - first:
+      213: -4163814819041439005
+    second: Hoja de peligros cristalinos luminosos_55
+  - first:
+      213: 6706945221560523443
+    second: Hoja de peligros cristalinos luminosos_56
+  - first:
+      213: 418695703115535529
+    second: Hoja de peligros cristalinos luminosos_57
+  - first:
+      213: -8861958012481259321
+    second: Hoja de peligros cristalinos luminosos_58
+  - first:
+      213: -4597682583951965655
+    second: Hoja de peligros cristalinos luminosos_59
+  - first:
+      213: 5078264469746180995
+    second: Hoja de peligros cristalinos luminosos_60
+  - first:
+      213: 1698668307559645377
+    second: Hoja de peligros cristalinos luminosos_61
+  - first:
+      213: 1598668756944539757
+    second: Hoja de peligros cristalinos luminosos_62
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Hoja de peligros cristalinos luminosos_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 571
+        width: 274
+        height: 117
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df22733c12e6b9130800000000000000
+      internalID: 3574571820536767229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de peligros cristalinos luminosos_1
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 566
+        width: 228
+        height: 171
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc7be23af78015f10800000000000000
+      internalID: 2256594232580945869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de peligros cristalinos luminosos_3
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 569
+        width: 368
+        height: 162
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 458da29de7b7bbd70800000000000000
+      internalID: 9059970860125444180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de peligros cristalinos luminosos_14
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 1
+        width: 295
+        height: 295
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d285a6fcfa6aee740800000000000000
+      internalID: 5183263495179360301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de peligros cristalinos luminosos_15
+      rect:
+        serializedVersion: 2
+        x: 977
+        y: 55
+        width: 452
+        height: 178
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb9079dd1aff84370800000000000000
+      internalID: 8307170583357360574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e1ee59b9709d4cc46a056ed7f9efcf98
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":3.0},"gridSpriteSize":{"x":295.0,"y":295.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Hoja de peligros cristalinos luminosos_0: 3574571820536767229
+      Hoja de peligros cristalinos luminosos_1: 2256594232580945869
+      Hoja de peligros cristalinos luminosos_10: 5125574515135023188
+      Hoja de peligros cristalinos luminosos_11: -8245328844030161438
+      Hoja de peligros cristalinos luminosos_12: 9194012246355571058
+      Hoja de peligros cristalinos luminosos_13: 3648818175041764217
+      Hoja de peligros cristalinos luminosos_14: 5183263495179360301
+      Hoja de peligros cristalinos luminosos_15: 8307170583357360574
+      Hoja de peligros cristalinos luminosos_16: -5164863827816475406
+      Hoja de peligros cristalinos luminosos_17: -5786422903503802278
+      Hoja de peligros cristalinos luminosos_2: -8296428064274205158
+      Hoja de peligros cristalinos luminosos_3: 9059970860125444180
+      Hoja de peligros cristalinos luminosos_4: 8637656541112665600
+      Hoja de peligros cristalinos luminosos_5: -1727172368726442243
+      Hoja de peligros cristalinos luminosos_6: -3453795911363305577
+      Hoja de peligros cristalinos luminosos_7: -4598181626278248816
+      Hoja de peligros cristalinos luminosos_8: 3313438882791978191
+      Hoja de peligros cristalinos luminosos_9: -4866552228327299498
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

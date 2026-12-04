@@ -1,0 +1,407 @@
+fileFormatVersion: 2
+guid: f49a5fa657d34234c990cece879d79f2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -220978653940907430
+    second: "Sprite de botones \u201CINICIAR\u201D animados_0"
+  - first:
+      213: 2137711172798190753
+    second: "Sprite de botones \u201CINICIAR\u201D animados_1"
+  - first:
+      213: -8793791581302007447
+    second: "Sprite de botones \u201CINICIAR\u201D animados_2"
+  - first:
+      213: -2668522981940509620
+    second: "Sprite de botones \u201CINICIAR\u201D animados_3"
+  - first:
+      213: 603561261235404884
+    second: "Sprite de botones \u201CINICIAR\u201D animados_4"
+  - first:
+      213: 6249862217343179329
+    second: "Sprite de botones \u201CINICIAR\u201D animados_5"
+  - first:
+      213: -5830442039052345400
+    second: "Sprite de botones \u201CINICIAR\u201D animados_6"
+  - first:
+      213: -7208375927043664576
+    second: "Sprite de botones \u201CINICIAR\u201D animados_7"
+  - first:
+      213: 5682648407360749009
+    second: "Sprite de botones \u201CINICIAR\u201D animados_8"
+  - first:
+      213: 4251079963760985554
+    second: "Sprite de botones \u201CINICIAR\u201D animados_9"
+  - first:
+      213: 4788334679757254344
+    second: "Sprite de botones \u201CINICIAR\u201D animados_10"
+  - first:
+      213: -1345893003399935067
+    second: "Sprite de botones \u201CINICIAR\u201D animados_11"
+  - first:
+      213: 1203250065254320388
+    second: "Sprite de botones \u201CINICIAR\u201D animados_12"
+  - first:
+      213: -7505955947414394358
+    second: "Sprite de botones \u201CINICIAR\u201D animados_13"
+  - first:
+      213: -6455503004230114909
+    second: "Sprite de botones \u201CINICIAR\u201D animados_14"
+  - first:
+      213: -7659540016835719973
+    second: "Sprite de botones \u201CINICIAR\u201D animados_15"
+  - first:
+      213: -4479918639035326349
+    second: "Sprite de botones \u201CINICIAR\u201D animados_16"
+  - first:
+      213: -5953126673420896979
+    second: "Sprite de botones \u201CINICIAR\u201D animados_17"
+  - first:
+      213: -4444597287075666257
+    second: "Sprite de botones \u201CINICIAR\u201D animados_18"
+  - first:
+      213: -5240156109980973705
+    second: "Sprite de botones \u201CINICIAR\u201D animados_19"
+  - first:
+      213: -718779982583293509
+    second: "Sprite de botones \u201CINICIAR\u201D animados_20"
+  - first:
+      213: -3530295673506273705
+    second: "Sprite de botones \u201CINICIAR\u201D animados_21"
+  - first:
+      213: 358752572462372639
+    second: "Sprite de botones \u201CINICIAR\u201D animados_22"
+  - first:
+      213: 8473231644899198443
+    second: "Sprite de botones \u201CINICIAR\u201D animados_23"
+  - first:
+      213: 2415081329105311713
+    second: "Sprite de botones \u201CINICIAR\u201D animados_24"
+  - first:
+      213: -2378122763002640725
+    second: "Sprite de botones \u201CINICIAR\u201D animados_25"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Sprite de botones \u201CINICIAR\u201D animados_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 362
+        width: 543
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5288e4c51deeecf0800000000000000
+      internalID: -220978653940907430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite de botones \u201CINICIAR\u201D animados_1"
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 362
+        width: 543
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a4150f4cfcaaad10800000000000000
+      internalID: 2137711172798190753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite de botones \u201CINICIAR\u201D animados_2"
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 362
+        width: 543
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9695ca7f52d26f580800000000000000
+      internalID: -8793791581302007447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite de botones \u201CINICIAR\u201D animados_3"
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 362
+        width: 543
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4448728c7087fad0800000000000000
+      internalID: -2668522981940509620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite de botones \u201CINICIAR\u201D animados_4"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 543
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4508f10f4c7406800800000000000000
+      internalID: 603561261235404884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite de botones \u201CINICIAR\u201D animados_5"
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 0
+        width: 543
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14a10efc298fbb650800000000000000
+      internalID: 6249862217343179329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite de botones \u201CINICIAR\u201D animados_6"
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 0
+        width: 543
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cfd7c24bdb161fa0800000000000000
+      internalID: -5830442039052345400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite de botones \u201CINICIAR\u201D animados_7"
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 0
+        width: 543
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 045d5153944b6fb90800000000000000
+      internalID: -7208375927043664576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 90dc2a0d5e19b864ba87ab59b1b02008
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":2.0},"gridSpriteSize":{"x":543.0,"y":362.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      "Sprite de botones \u201CINICIAR\u201D animados_0": -220978653940907430
+      "Sprite de botones \u201CINICIAR\u201D animados_1": 2137711172798190753
+      "Sprite de botones \u201CINICIAR\u201D animados_2": -8793791581302007447
+      "Sprite de botones \u201CINICIAR\u201D animados_3": -2668522981940509620
+      "Sprite de botones \u201CINICIAR\u201D animados_4": 603561261235404884
+      "Sprite de botones \u201CINICIAR\u201D animados_5": 6249862217343179329
+      "Sprite de botones \u201CINICIAR\u201D animados_6": -5830442039052345400
+      "Sprite de botones \u201CINICIAR\u201D animados_7": -7208375927043664576
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,481 @@
+fileFormatVersion: 2
+guid: c74bc1ae7bf04a147943a92a7bc1ce9a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4569090700953489000
+    second: "Tileset de Bosque Oscuro 3\xD73_0"
+  - first:
+      213: -316089235026344065
+    second: "Tileset de Bosque Oscuro 3\xD73_1"
+  - first:
+      213: -4211457320976141590
+    second: "Tileset de Bosque Oscuro 3\xD73_2"
+  - first:
+      213: -6071294121202601175
+    second: "Tileset de Bosque Oscuro 3\xD73_3"
+  - first:
+      213: 1868631041530588295
+    second: "Tileset de Bosque Oscuro 3\xD73_4"
+  - first:
+      213: -4219452097934192942
+    second: "Tileset de Bosque Oscuro 3\xD73_5"
+  - first:
+      213: 373706793195051901
+    second: "Tileset de Bosque Oscuro 3\xD73_6"
+  - first:
+      213: -3639954656451483842
+    second: "Tileset de Bosque Oscuro 3\xD73_7"
+  - first:
+      213: 8113665959188706826
+    second: "Tileset de Bosque Oscuro 3\xD73_8"
+  - first:
+      213: 7280038387420044698
+    second: "Tileset de Bosque Oscuro 3\xD73_9"
+  - first:
+      213: 554175969602631419
+    second: "Tileset de Bosque Oscuro 3\xD73_10"
+  - first:
+      213: -2966825728431660423
+    second: "Tileset de Bosque Oscuro 3\xD73_11"
+  - first:
+      213: -6663069483601838883
+    second: "Tileset de Bosque Oscuro 3\xD73_12"
+  - first:
+      213: -5158358038581877742
+    second: "Tileset de Bosque Oscuro 3\xD73_13"
+  - first:
+      213: -7391347672418637347
+    second: "Tileset de Bosque Oscuro 3\xD73_14"
+  - first:
+      213: 700002848873258183
+    second: "Tileset de Bosque Oscuro 3\xD73_15"
+  - first:
+      213: -1815596304034942615
+    second: "Tileset de Bosque Oscuro 3\xD73_16"
+  - first:
+      213: 802722265928345575
+    second: "Tileset de Bosque Oscuro 3\xD73_17"
+  - first:
+      213: -2781744945413242581
+    second: "Tileset de Bosque Oscuro 3\xD73_18"
+  - first:
+      213: -3698333589920019506
+    second: "Tileset de Bosque Oscuro 3\xD73_19"
+  - first:
+      213: -8159639775132925757
+    second: "Tileset de Bosque Oscuro 3\xD73_20"
+  - first:
+      213: -6094037755820062286
+    second: "Tileset de Bosque Oscuro 3\xD73_21"
+  - first:
+      213: -564022762976629955
+    second: "Tileset de Bosque Oscuro 3\xD73_22"
+  - first:
+      213: 8974938027423089451
+    second: "Tileset de Bosque Oscuro 3\xD73_23"
+  - first:
+      213: 5979127663821160936
+    second: "Tileset de Bosque Oscuro 3\xD73_24"
+  - first:
+      213: -8088949100645568319
+    second: "Tileset de Bosque Oscuro 3\xD73_25"
+  - first:
+      213: -8969974633506900308
+    second: "Tileset de Bosque Oscuro 3\xD73_26"
+  - first:
+      213: -3261524098522767150
+    second: "Tileset de Bosque Oscuro 3\xD73_27"
+  - first:
+      213: -6731404455996022388
+    second: "Tileset de Bosque Oscuro 3\xD73_28"
+  - first:
+      213: -6383429141049071015
+    second: "Tileset de Bosque Oscuro 3\xD73_29"
+  - first:
+      213: -2491655687584243545
+    second: "Tileset de Bosque Oscuro 3\xD73_30"
+  - first:
+      213: -8128813980797072725
+    second: "Tileset de Bosque Oscuro 3\xD73_31"
+  - first:
+      213: -8171190020056597222
+    second: "Tileset de Bosque Oscuro 3\xD73_32"
+  - first:
+      213: 9205620965931453504
+    second: "Tileset de Bosque Oscuro 3\xD73_33"
+  - first:
+      213: 7362066818444410266
+    second: "Tileset de Bosque Oscuro 3\xD73_34"
+  - first:
+      213: -9171968776654803211
+    second: "Tileset de Bosque Oscuro 3\xD73_35"
+  - first:
+      213: 7205601119119103812
+    second: "Tileset de Bosque Oscuro 3\xD73_36"
+  - first:
+      213: 6510710993970099126
+    second: "Tileset de Bosque Oscuro 3\xD73_37"
+  - first:
+      213: 1149045504994133099
+    second: "Tileset de Bosque Oscuro 3\xD73_38"
+  - first:
+      213: -7860074051275670935
+    second: "Tileset de Bosque Oscuro 3\xD73_39"
+  - first:
+      213: -5963761002882044963
+    second: "Tileset de Bosque Oscuro 3\xD73_40"
+  - first:
+      213: -7507617722843014785
+    second: "Tileset de Bosque Oscuro 3\xD73_41"
+  - first:
+      213: 5836861548833500621
+    second: "Tileset de Bosque Oscuro 3\xD73_42"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 256
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Tileset de Bosque Oscuro 3\xD73_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 832
+        width: 420
+        height: 415
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 891702f27345790c0800000000000000
+      internalID: -4569090700953489000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Tileset de Bosque Oscuro 3\xD73_1"
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 832
+        width: 420
+        height: 415
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f770ee4f3860d9bf0800000000000000
+      internalID: -316089235026344065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Tileset de Bosque Oscuro 3\xD73_2"
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 832
+        width: 420
+        height: 415
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae2bf7c31e5ed85c0800000000000000
+      internalID: -4211457320976141590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Tileset de Bosque Oscuro 3\xD73_3"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 417
+        width: 420
+        height: 415
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9233dc2f92e6ebba0800000000000000
+      internalID: -6071294121202601175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Tileset de Bosque Oscuro 3\xD73_4"
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 417
+        width: 420
+        height: 415
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78ce2b62806bee910800000000000000
+      internalID: 1868631041530588295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Tileset de Bosque Oscuro 3\xD73_5"
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 417
+        width: 420
+        height: 415
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2de0bdb2cae7175c0800000000000000
+      internalID: -4219452097934192942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Tileset de Bosque Oscuro 3\xD73_6"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2
+        width: 420
+        height: 415
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7b9a82395caf2500800000000000000
+      internalID: 373706793195051901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Tileset de Bosque Oscuro 3\xD73_7"
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 2
+        width: 420
+        height: 415
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e372ea776884c7dc0800000000000000
+      internalID: -3639954656451483842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Tileset de Bosque Oscuro 3\xD73_8"
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 2
+        width: 420
+        height: 415
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a063f9ba338899070800000000000000
+      internalID: 8113665959188706826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: c231bee4f205be94ba58e59bb89525fc
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":3.0,"y":3.0},"gridSpriteSize":{"x":420.0,"y":415.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      "Tileset de Bosque Oscuro 3\xD73_0": -4569090700953489000
+      "Tileset de Bosque Oscuro 3\xD73_1": -316089235026344065
+      "Tileset de Bosque Oscuro 3\xD73_2": -4211457320976141590
+      "Tileset de Bosque Oscuro 3\xD73_3": -6071294121202601175
+      "Tileset de Bosque Oscuro 3\xD73_4": 1868631041530588295
+      "Tileset de Bosque Oscuro 3\xD73_5": -4219452097934192942
+      "Tileset de Bosque Oscuro 3\xD73_6": 373706793195051901
+      "Tileset de Bosque Oscuro 3\xD73_7": -3639954656451483842
+      "Tileset de Bosque Oscuro 3\xD73_8": 8113665959188706826
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
